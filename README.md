@@ -9,8 +9,8 @@ A read-only check that a release tag names the version its commit declares, and 
 has not been reused for different code. Answers pass, mismatch, or "not decidable" (exit 2, never a
 pass).
 
-- [closure_drift 1.9.0](https://github.com/luizfnsilva/closure_drift/releases/tag/v1.9.0): wheel and sdist built from the tag with pinned tools, rebuilt bit for bit outside CI, with provenance attestations, [DOI 10.5281/zenodo.24242196](https://doi.org/10.5281/zenodo.24242196)
-- GitHub Action `luizfnsilva/closure_drift@v1.9.0`, and a [GitLab CI/CD Catalog component](https://gitlab.com/explore/catalog/lfnsilva.invest/closure-drift)
+- [closure_drift 1.11.2](https://github.com/luizfnsilva/closure_drift/releases/tag/v1.11.2): wheel and sdist built from the tag with pinned tools, rebuilt bit for bit outside CI, with provenance attestations, [DOI 10.5281/zenodo.24380488](https://doi.org/10.5281/zenodo.24380488)
+- GitHub Action `luizfnsilva/closure_drift@v1.11.2`, and a [GitLab CI/CD Catalog component](https://gitlab.com/explore/catalog/lfnsilva.invest/closure-drift)
 - [Gate on both platforms](https://github.com/luizfnsilva/closure-drift-release-examples#two-platforms-same-gate): the publish job runs on a correct release, and drift or an undecidable case stops it
 - [Tag/version mismatches and package registries](https://github.com/luizfnsilva/tag-registry-survey-2026-11): of 82 tags that name a version their commit does not declare, 23 had that version published (pre-registered, data public)
 
@@ -32,7 +32,7 @@ pass).
 | [ofek/hatch-vcs#115](https://github.com/ofek/hatch-vcs/pull/115) | docs: `tag-pattern` default linked to the current setuptools-scm docs | open |
 | [tyki6/MyJWT#154](https://github.com/tyki6/MyJWT/issues/154) | tag `2.1.0` declares version `2.0.0` in `pyproject.toml` | open |
 | [dfurtado/dataclass-csv#77](https://github.com/dfurtado/dataclass-csv/issues/77) | tag `1.4.1` points to a commit that declares `1.4.0` | open |
-| [fillipe-gsm/python-tsp#73](https://github.com/fillipe-gsm/python-tsp/issues/73) | tag `v0.5.0` points to a commit that declares `0.4.2` | open |
+| [fillipe-gsm/python-tsp#73](https://github.com/fillipe-gsm/python-tsp/issues/73) | tag `v0.5.0` points to a commit that declares `0.4.2` | fixed: the maintainer re-pointed `v0.5.0` to the bump commit |
 | [strawberry-graphql/strawberry#4808](https://github.com/strawberry-graphql/strawberry/discussions/4808) | discussion: a read-only tag/version check in the release workflow | open |
 | [strawberry-graphql/strawberry-django#993](https://github.com/strawberry-graphql/strawberry-django/issues/993) | question: a read-only tag/version check in the release workflow | open |
 | [usecross/cross-web#22](https://github.com/usecross/cross-web/issues/22) | question: a read-only tag/version check in the release workflow | open |
